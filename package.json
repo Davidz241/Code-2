@@ -1,0 +1,26 @@
+{
+  "name": "code-2",
+  "version": "1.0.0",
+  "description": "This is a Code 2 repository",
+  "homepage": "https://github.com/Davidz241/Code-2#readme",
+  "bugs": {
+    "url": "https://github.com/Davidz241/Code-2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davidz241/Code-2.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.38.0",
+    "eslint": "^9.38.0",
+    "globals": "^16.4.0",
+    "typescript-eslint": "^8.46.2"
+  }
+}
